@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All-Rights-Reserved"
+
+[[mods]]
+modId="nexia_demo"
+version="1.0.0"
+displayName="Nexia Demo Menu"
+authors="NEXIA STUDIO"
+credits="Nexia UI CUSTOM - Powered by NEXIA STUDIO"
+displayURL="https://nexiaui.nexiateam.site"
+logoFile="nexia_demo_cover.png"
+logoBlur=false
+description='''Custom main menu made with Nexia UI CUSTOM.
+Powered by NEXIA STUDIO'''
+
+[[dependencies.nexia_demo]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.nexia_demo]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="CLIENT"
