@@ -1,0 +1,684 @@
+{
+  "designWidth": 1920,
+  "designHeight": 1080,
+  "background": "#06070a",
+  "clickSound": true,
+  "parallaxSmooth": 4,
+  "music": {
+    "enabled": false,
+    "volume": 0.8
+  },
+  "elements": [
+    {
+      "id": "พื้นหลัง (ใส่รูปได้)",
+      "type": "image",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0,
+      "fit": "cover",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 1920,
+      "texH": 1080,
+      "tex": "el_1.png"
+    },
+    {
+      "id": "แสงฟุ้ง",
+      "type": "image",
+      "x": 1080,
+      "y": -260,
+      "w": 1200,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 1,
+      "ay": 0,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 24,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 1200,
+      "texH": 1200,
+      "tex": "el_2.png"
+    },
+    {
+      "id": "เงาซ้าย",
+      "type": "image",
+      "x": 0,
+      "y": 0,
+      "w": 1050,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0,
+      "fit": "stretch",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 1050,
+      "texH": 1080,
+      "tex": "el_3.png"
+    },
+    {
+      "id": "โลโก้",
+      "type": "image",
+      "x": 110,
+      "y": 170,
+      "w": 900,
+      "h": 180,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "fade",
+        "delay": 0,
+        "duration": 0.8,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 900,
+      "texH": 180,
+      "tex": "el_4.png"
+    },
+    {
+      "id": "คำโปรย",
+      "type": "image",
+      "x": 118,
+      "y": 345,
+      "w": 800,
+      "h": 56,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "fade",
+        "delay": 0.15,
+        "duration": 0.8,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 800,
+      "texH": 56,
+      "tex": "el_5.png"
+    },
+    {
+      "id": "เส้นคั่น",
+      "type": "image",
+      "x": 120,
+      "y": 425,
+      "w": 560,
+      "h": 3,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 560,
+      "texH": 3,
+      "tex": "el_6.png"
+    },
+    {
+      "id": "ปุ่ม PLAY",
+      "type": "image",
+      "x": 96,
+      "y": 455,
+      "w": 620,
+      "h": 110,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "slide_left",
+        "delay": 0.2,
+        "duration": 0.55,
+        "dist": 80
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 18,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "connect",
+        "ip": "play.example.com:25565",
+        "name": "My Server",
+        "url": ""
+      },
+      "texW": 620,
+      "texH": 110,
+      "tex": "el_7.png",
+      "texHover": "el_7_h.png"
+    },
+    {
+      "id": "ปุ่ม SINGLEPLAYER",
+      "type": "image",
+      "x": 96,
+      "y": 571,
+      "w": 620,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "slide_left",
+        "delay": 0.27,
+        "duration": 0.55,
+        "dist": 80
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 18,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "singleplayer",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 620,
+      "texH": 70,
+      "tex": "el_8.png",
+      "texHover": "el_8_h.png"
+    },
+    {
+      "id": "ปุ่ม MODS",
+      "type": "image",
+      "x": 96,
+      "y": 647,
+      "w": 620,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "slide_left",
+        "delay": 0.34,
+        "duration": 0.55,
+        "dist": 80
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 18,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "mods",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 620,
+      "texH": 70,
+      "tex": "el_9.png",
+      "texHover": "el_9_h.png"
+    },
+    {
+      "id": "ปุ่ม SETTINGS",
+      "type": "image",
+      "x": 96,
+      "y": 723,
+      "w": 620,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "slide_left",
+        "delay": 0.41000000000000003,
+        "duration": 0.55,
+        "dist": 80
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 18,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "options",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 620,
+      "texH": 70,
+      "tex": "el_10.png",
+      "texHover": "el_10_h.png"
+    },
+    {
+      "id": "ปุ่ม QUIT",
+      "type": "image",
+      "x": 96,
+      "y": 799,
+      "w": 620,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 0.5,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "slide_left",
+        "delay": 0.48000000000000004,
+        "duration": 0.55,
+        "dist": 80
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 18,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "quit",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 620,
+      "texH": 70,
+      "tex": "el_11.png",
+      "texHover": "el_11_h.png"
+    },
+    {
+      "id": "ปุ่มเพลง",
+      "type": "image",
+      "x": 60,
+      "y": 968,
+      "w": 230,
+      "h": 58,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 1,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1.05,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "toggle_music",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 230,
+      "texH": 58,
+      "tex": "el_12.png",
+      "texHover": "el_12_h.png",
+      "texAlt": "el_12_off.png",
+      "texAltHover": "el_12_off_h.png"
+    },
+    {
+      "id": "ปุ่ม Discord",
+      "type": "image",
+      "x": 306,
+      "y": 968,
+      "w": 200,
+      "h": 58,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 0,
+      "ay": 1,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1.05,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "url",
+        "ip": "",
+        "name": "",
+        "url": "https://discord.gg/"
+      },
+      "texW": 200,
+      "texH": 58,
+      "tex": "el_13.png",
+      "texHover": "el_13_h.png"
+    },
+    {
+      "id": "เวอร์ชัน (ฟอนต์เกม)",
+      "type": "text_mc",
+      "x": 1300,
+      "y": 960,
+      "w": 580,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "ax": 1,
+      "ay": 1,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "text": "Minecraft {version} · {mods} mods",
+      "color": -2630682,
+      "fontSize": 22,
+      "shadow": true,
+      "align": "right"
+    },
+    {
+      "id": "เครดิต",
+      "type": "image",
+      "x": 1300,
+      "y": 1000,
+      "w": 580,
+      "h": 40,
+      "rot": 0,
+      "opacity": 0.6,
+      "ax": 1,
+      "ay": 1,
+      "fit": "anchor",
+      "visible": true,
+      "parallax": 0,
+      "anim": {
+        "type": "none",
+        "delay": 0,
+        "duration": 0.5,
+        "dist": 60
+      },
+      "loop": {
+        "type": "none",
+        "period": 2,
+        "amount": 12,
+        "delay": 0,
+        "repeat": true
+      },
+      "keys": [],
+      "hover": {
+        "scale": 1,
+        "dx": 0,
+        "dy": 0,
+        "speed": 12
+      },
+      "action": {
+        "type": "none",
+        "ip": "",
+        "name": "",
+        "url": ""
+      },
+      "texW": 580,
+      "texH": 40,
+      "tex": "el_15.png"
+    }
+  ]
+}
